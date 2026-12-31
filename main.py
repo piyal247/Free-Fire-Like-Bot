@@ -11,7 +11,7 @@ import sys
 # ╔══════════════════════════════════════════════════════════════════╗
 # ║  CREATOR: Md Emdadul Haque Shuvo 
 # ║  TELEGRAN: https://t.me/fire_fire_free_like
-# ║  PERSONAL TELEGRAM: https://t.me/@Emdadul2005
+# ║  PERSONAL TELEGRAM: https://t.me/@emdadul2005
 # ╚══════════════════════════════════════════════════════════════════╝
 
 # Configure logging
@@ -31,7 +31,7 @@ if not BOT_TOKEN:
 REQUIRED_CHANNELS = ["https://t.me/Free_Like_BD"]
 GROUP_JOIN_LINK = "https://t.me/fire_fire_free_like"
 OWNER_ID = 8485625011
-OWNER_USERNAME = "@Emdadul2005"
+OWNER_USERNAME = "@emdadul2005"
 
 bot = telebot.TeleBot(BOT_TOKEN)
 like_tracker = {}   # in-memory cache
@@ -222,7 +222,7 @@ def process_like(message, region, uid):
         usage["last_used"] = now_utc
         like_tracker[user_id] = usage
         
-        response_text = f"""✅ *Request Processed Successfully*\n\n👤 *Name:* `{player_name}`\n🆔 *UID:* `{player_uid}`\n🌍 *Region:* `{region}`\n🤡 *Likes Before:* `{likes_before}`\n📈 *Likes Added:* `{likes_given}`\n🗿 *Total Likes Now:* `{total_like}`\n🔐 *Remaining Requests:* `{max_limit - usage['used']}`\n👑 *Credit:* @Emdadul2005"""
+        response_text = f"""✅ *Request Processed Successfully*\n\n👤 *Name:* `{player_name}`\n🆔 *UID:* `{player_uid}`\n🌍 *Region:* `{region}`\n🤡 *Likes Before:* `{likes_before}`\n📈 *Likes Added:* `{likes_given}`\n🗿 *Total Likes Now:* `{total_like}`\n🔐 *Remaining Requests:* `{max_limit - usage['used']}`\n👑 *Credit:* @emdadul2005"""
 
         markup = InlineKeyboardMarkup()
 
@@ -273,7 +273,7 @@ def help_command(message):
             f"🆘 `/help` - Show this help menu\n\n"
             f"👑 *Owner Commands:*\n"
             f"📈 `/remain` - Show all users' usage & stats\n\n"
-            f"📞 *Support:* {@Emdadul2005}"
+            f"📞 *Support:* {@emdadul2005}"
         )
         bot.reply_to(message, help_text, parse_mode="Markdown")
         return
