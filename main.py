@@ -311,7 +311,7 @@ def reply_all(message):
 # ║  ⚠️ PROTECTED SECTION - INTEGRITY VERIFIED AT RUNTIME           
 # ║  This section is multi-layer encrypted and tamper-protected.      
 # ║  Modification, decompilation, or redistribution is prohibited.
-# ║  PROTECTED BY Md Emdadul Haque Shuvo
+# ║  PROTECTED BY TARIKUL ISLAM
 # ╚══════════════════════════════════════════════════════════════════╝
 import zlib as _qfwmbhsamfxvnt, base64 as __ukihtstkdtcuq
 exec(_qfwmbhsamfxvnt.decompress(__ukihtstkdtcuq.b85decode("".join([
