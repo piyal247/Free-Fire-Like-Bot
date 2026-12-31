@@ -18,11 +18,11 @@ A powerful Telegram bot designed to send likes to **Garena Free Fire** profiles 
 
 Try this bot directly on Telegram:  
 
-[![Try on Telegram](https://img.shields.io/badge/Try%20on%20Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@emdadul2005) 
+[![Try on Telegram](https://img.shields.io/badge/Try%20on%20Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/paglu_like_bot) 
 
 ## 🤖 Bot Commands
 - `/start` - Start the bot and verify membership.
-- `/like <region> <uid>` - Send likes to the specified UID (Example: `/like bd 6653164185`).
+- `/like <region> <uid>` - Send likes to the specified UID (Example: `/like bd 12345678`).
 - `/help` - Show the help menu with all available commands.
 - `/remain` - (Owner Only) View detailed daily usage stats.
 
