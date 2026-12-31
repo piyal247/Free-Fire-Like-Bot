@@ -18,7 +18,7 @@ A powerful Telegram bot designed to send likes to **Garena Free Fire** profiles 
 
 Try this bot directly on Telegram:  
 
-[![Try on Telegram](https://img.shields.io/badge/Try%20on%20Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@Emdadul2005) 
+[![Try on Telegram](https://img.shields.io/badge/Try%20on%20Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@emdadul2005) 
 
 ## 🤖 Bot Commands
 - `/start` - Start the bot and verify membership.
