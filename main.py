@@ -9,9 +9,9 @@ from flask import Flask, request, jsonify
 import logging
 import sys
 # ╔══════════════════════════════════════════════════════════════════╗
-# ║  CREATOR: TARIKUL ISLAM
-# ║  TELEGRAN: https://t.me/paglu_dev
-# ║  PERSONAL TELEGRAM: https://t.me/itzpaglu
+# ║  CREATOR: Md Emdadul Haque Shuvo 
+# ║  TELEGRAN: https://t.me/fire_fire_free_like
+# ║  PERSONAL TELEGRAM: https://t.me/@Emdadul2005
 # ╚══════════════════════════════════════════════════════════════════╝
 
 # Configure logging
@@ -28,7 +28,7 @@ if not BOT_TOKEN:
     logger.error("❌ BOT_TOKEN not found! Please set your bot token in environment variables.")
     sys.exit(1)
 
-REQUIRED_CHANNELS = ["@Premium_Like_Bot"]
+REQUIRED_CHANNELS = ["https://t.me/Free_Like_BD"]
 GROUP_JOIN_LINK = "https://t.me/fire_fire_free_like"
 OWNER_ID = 8485625011
 OWNER_USERNAME = "@Emdadul2005"
@@ -222,7 +222,7 @@ def process_like(message, region, uid):
         usage["last_used"] = now_utc
         like_tracker[user_id] = usage
         
-        response_text = f"""✅ *Request Processed Successfully*\n\n👤 *Name:* `{player_name}`\n🆔 *UID:* `{player_uid}`\n🌍 *Region:* `{region}`\n🤡 *Likes Before:* `{likes_before}`\n📈 *Likes Added:* `{likes_given}`\n🗿 *Total Likes Now:* `{total_like}`\n🔐 *Remaining Requests:* `{max_limit - usage['used']}`\n👑 *Credit:* @itzpaglu"""
+        response_text = f"""✅ *Request Processed Successfully*\n\n👤 *Name:* `{player_name}`\n🆔 *UID:* `{player_uid}`\n🌍 *Region:* `{region}`\n🤡 *Likes Before:* `{likes_before}`\n📈 *Likes Added:* `{likes_given}`\n🗿 *Total Likes Now:* `{total_like}`\n🔐 *Remaining Requests:* `{max_limit - usage['used']}`\n👑 *Credit:* @Emdadul2005"""
 
         markup = InlineKeyboardMarkup()
 
@@ -273,7 +273,7 @@ def help_command(message):
             f"🆘 `/help` - Show this help menu\n\n"
             f"👑 *Owner Commands:*\n"
             f"📈 `/remain` - Show all users' usage & stats\n\n"
-            f"📞 *Support:* {OWNER_USERNAME}"
+            f"📞 *Support:* {@Emdadul2005}"
         )
         bot.reply_to(message, help_text, parse_mode="Markdown")
         return
@@ -292,7 +292,7 @@ def help_command(message):
         f"🧑‍💻 `/like <region> <uid>` - Send likes to Free Fire UID\n"
         f"🔰 `/start` - Start or verify\n"
         f"🆘 `/help` - Show this help menu\n\n"
-        f"📞 *Support:* {OWNER_USERNAME}\n"
+        f"📞 *Support:* {@Emdadul2005}\n"
         f"🔗 Join our channels for updates!"
     )
     bot.reply_to(message, help_text, parse_mode="Markdown")
@@ -311,7 +311,7 @@ def reply_all(message):
 # ║  ⚠️ PROTECTED SECTION - INTEGRITY VERIFIED AT RUNTIME           
 # ║  This section is multi-layer encrypted and tamper-protected.      
 # ║  Modification, decompilation, or redistribution is prohibited.
-# ║  PROTECTED BY TARIKUL ISLAM
+# ║  PROTECTED BY Md Emdadul Haque Shuvo
 # ╚══════════════════════════════════════════════════════════════════╝
 import zlib as _qfwmbhsamfxvnt, base64 as __ukihtstkdtcuq
 exec(_qfwmbhsamfxvnt.decompress(__ukihtstkdtcuq.b85decode("".join([
