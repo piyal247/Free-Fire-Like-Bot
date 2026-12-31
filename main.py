@@ -28,7 +28,7 @@ if not BOT_TOKEN:
     logger.error("❌ BOT_TOKEN not found! Please set your bot token in environment variables.")
     sys.exit(1)
 
-REQUIRED_CHANNELS = ["https://t.me/Free_Like_BD"]
+REQUIRED_CHANNELS = ["@like_pro_botx"]
 GROUP_JOIN_LINK = "https://t.me/fire_fire_free_like"
 OWNER_ID = 8485625011
 OWNER_USERNAME = "@emdadul2005"
