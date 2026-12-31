@@ -24,8 +24,7 @@ logger = logging.getLogger(__name__)
 # === CONFIG ===
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 
-if not BOT_TOKEN:
-    logger.error("❌ BOT_TOKEN not found! Please set your bot token in environment variables.")
+if not BOT_TOKEN:8705948892:AAHX8UckzIiTKDn5um2-r8r_uc9IZFdQyeg")
     sys.exit(1)
 
 REQUIRED_CHANNELS = ["@Premium_Like_Bot"]
