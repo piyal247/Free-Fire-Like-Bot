@@ -72,7 +72,7 @@ def is_user_in_channel(user_id):
 
 
 def call_api(region, uid):
-    url = f"samolkavach_4f8e2b7c9a1d4e6f8b2c3d5e7f9a0b1c"
+    url = f"https://fflikes.ucbot.net/uid-stats?api_key=your_api_key_here&uid=1234567890&days=30"
     try:
         response = requests.get(url, timeout=20)
         if response.status_code != 200:
