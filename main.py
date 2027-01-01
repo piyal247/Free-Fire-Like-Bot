@@ -72,7 +72,7 @@ def is_user_in_channel(user_id):
 
 
 def call_api(region, uid):
-    url = f"https://zbrlike.com/ghostxlike?region=BD&uid=1234567890&pkgorder=200lk&userkey=$LIKE_API_KEY"
+    url = f"samolkavach_4f8e2b7c9a1d4e6f8b2c3d5e7f9a0b1c"
     try:
         response = requests.get(url, timeout=20)
         if response.status_code != 200:
